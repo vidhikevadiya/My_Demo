@@ -284,7 +284,21 @@
     </section>
 
 
-  
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>
+            Have a project in mind? Let's work together.
+        </p>
+
+        <a href="mailto:hello@example.com" class="contact-btn">
+            Contact Us
+        </a>
+
+    </section>
+
 
     <!-- Footer -->
     <footer>
