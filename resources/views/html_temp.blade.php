@@ -289,7 +289,7 @@
         <h2>Contact Us</h2>
 
         <p>
-            Have a project in mind? Let's work together.
+            You have a project in your mind? Let's work together.
         </p>
 
         <a href="mailto:hello@example.com" class="contact-btn">
